@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f5edf8, #fdf2f0, #eeeaf8);
+    min-height: 100vh;
+    color: #51465b;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-size: 27px;
+    color: #755487;
+    letter-spacing: -1px;
+}
+
+nav h2 span { color: #d38ba7; }
+
+nav p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a08ba9;
+}
+
+.main-content {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.heading { margin-bottom: 35px; }
+
+.small-title {
+    color: #b080a0;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.heading h1 {
+    font-size: 48px;
+    margin: 15px 0;
+    color: #51415f;
+    font-weight: 600;
+}
+
+.heading h1 span {
+    color: #b17eac;
+    font-style: italic;
+}
+
+.heading p {
+    color: #96849e;
+    font-size: 15px;
+}
+
+.quote-card {
+    background: rgba(255, 255, 255, 0.83);
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 25px;
+    padding: 35px 45px;
+    box-shadow: 0 20px 55px rgba(100, 70, 120, 0.12);
+    text-align: left;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    color: #a68caf;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+}
+
+.quote-icon {
+    font-size: 85px;
+    height: 80px;
+    color: #d6bddf;
+    font-family: Georgia, serif;
+}
+
+#quote {
+    font-size: 29px;
+    line-height: 1.6;
+    color: #79558f;
+    margin: 15px 0 20px;
+    min-height: 90px;
+    transition: color 0.3s ease, opacity 0.25s ease, transform 0.25s ease;
+}
+
+#quote.changing {
+    opacity:  0;
+    transform: translateY(8px);
+}
+
+#author {
+    color: #a080aa;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.divider {
+    height: 1px;
+    background: #eee4f0;
+    margin: 30px 0;
+}
+
+.settings {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.color-setting {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.color-setting label {
+    color: #a18aab;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+}
+
+.color-palette {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.color-dot {
+    width: 25px;
+    height: 25px;
+    padding: 0;
+    border-radius: 50%;
+    border: 3px solid white;
+    outline: 1px solid transparent;
+    box-shadow: 0 2px 7px rgba(70, 50, 80, 0.18);
+    cursor: pointer;
+    transition: transform 0.2s ease, outline-color 0.2s ease;
+}
+
+.color-dot:nth-child(1) { background: #79558f; }
+.color-dot:nth-child(2) { background: #bd6687; }
+.color-dot:nth-child(3) { background: #547d77; }
+.color-dot:nth-child(4) { background: #bd8650; }
+.color-dot:nth-child(5) { background: #55749c; }
+.color-dot:nth-child(6) { background: #4b4650; }
+.color-dot:nth-child(7) { background: #ad6259; }
+.color-dot:nth-child(8) { background: #668c58; }
+
+.color-dot:hover { transform: scale(1.15); }
+.color-dot.active { outline: 2px solid #9b7aa8; }
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 17px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.copy-btn, .prev-btn {
+    background: #f0e8f4;
+    color: #79558f;
+}
+
+.next-btn {
+    background: #89679f;
+    color: white;
+}
+
+.actions button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(100,70,120,0.15);
+}
+
+.actions button:active { transform: scale(0.96); }
+
+.bottom-text {
+    margin-top: 35px;
+    color: #aa96b0;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #a38eaa;
+    font-size: 12px;
+}
+
+@media(max-width: 600px) {
+    nav {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    nav p { font-size: 8px; }
+    .heading h1 { font-size: 35px; }
+
+    .quote-card { padding: 25px 20px; }
+    #quote { font-size: 23px; min-height: 0; }
+
+    .settings { align-items: stretch; }
+    .actions { width: 100%; }
+    .actions button { flex: 1; }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuoteSpace | Daily Inspiration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <h2>QuoteSpace<span>.</span></h2>
+            <p>YOUR DAILY DOSE OF INSPIRATION</p>
+        </nav>
+
+        <main class="main-content">
+            <div class="heading">
+                <span class="small-title">A MOMENT FOR YOURSELF</span>
+                <h1>Words that <span>inspire.</span></h1>
+                <p>Find a little inspiration in every moment.</p>
+            </div>
+
+            <section class="quote-card">
+                <div class="card-top">
+                    <span>✦ DAILY INSPIRATION</span>
+                    <span id="quoteCount">01 / 50</span>
+                </div>
+
+                <div class="quote-icon">“</div>
+                <h2 id="quote">Believe in yourself and all that you are.</h2>
+                <p id="author">— Christian D. Larson</p>
+
+                <div class="divider"></div>
+
+                <div class="settings">
+                    <div class="color-setting">
+                        <label>CHOOSE YOUR QUOTE COLOR</label>
+                        <div class="color-palette" id="colorPalette">
+                            <button class="color-dot active" type="button" data-color="#79558f" aria-label="Lavender" title="Lavender"></button>
+                            <button class="color-dot" type="button" data-color="#bd6687" aria-label="Rose pink" title="Rose pink"></button>
+                            <button class="color-dot" type="button" data-color="#547d77" aria-label="Sage green" title="Sage green"></button>
+                            <button class="color-dot" type="button" data-color="#bd8650" aria-label="Warm gold" title="Warm gold"></button>
+                            <button class="color-dot" type="button" data-color="#55749c" aria-label="Ocean blue" title="Ocean blue"></button>
+                            <button class="color-dot" type="button" data-color="#4b4650" aria-label="Charcoal" title="Charcoal"></button>
+                            <button class="color-dot" type="button" data-color="#ad6259" aria-label="Terracotta" title="Terracotta"></button>
+                            <button class="color-dot" type="button" data-color="#668c58" aria-label="Leaf green" title="Leaf green"></button>
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button id="copyBtn" class="copy-btn" type="button">♧ Copy</button>
+                        <button id="prevBtn" class="prev-btn" type="button" aria-label="Previous quote">←</button>
+                        <button id="nextBtn" class="next-btn" type="button">New Quote ✦</button>
+                    </div>
+                </div>
+            </section>
+
+            <p class="bottom-text">TAKE A BREATH. READ A QUOTE. KEEP GOING.</p>
+        </main>
+
+        <footer>Made with love ♡ | QuoteSpace 2026</footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
